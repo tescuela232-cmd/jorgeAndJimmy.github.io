@@ -1,0 +1,64 @@
+.cabezal {
+    background: #563210; 
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contenedorchoncho {
+    display: grid;
+    grid-template-columns: 0.9fr 1fr 0.9fr; 
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.cajach {
+    background: #563210;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    height: 280px;
+	width: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagenp {           
+  height: 310px;
+  width: 500px;
+  display: block;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+  border-radius: 10px;
+}
+body {
+	background: #ffe4c4;
+}
+
+.cajacentro {
+    background: #563210;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 15px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.final {
+    background: #563210;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.coso {
+	width: 500px;
+	height: 400px;
+}

@@ -1,0 +1,23 @@
+body {
+	background: #66ccff;
+}
+
+.tititle {
+	color: grey;
+	font-family: verdana;
+}
+
+.imagen {
+	border-radius: 50px;
+	border: 30px solid #6633ff
+}
+
+.subT {
+	color: purple;
+	font-family: Time-New-Roman;
+	letter-spacing: 10px;
+}
+
+.textoG {
+	letter-spacing: 2px;
+}
